@@ -24,6 +24,8 @@ CONFIG = {
 
     # Hypothesis: single thread avoids overhead for small LPs
     "threads": 1,               # 0 = auto
+    # Hypothesis: limit simplex concurrency to 1 to avoid internal overhead
+    "simplex_max_concurrency": 1,
 }
 
 

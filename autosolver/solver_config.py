@@ -12,6 +12,9 @@ CONFIG = {
     # Hypothesis: skip scaling overhead for small LPs
     "simplex_scale_strategy": 0,  # 0=off, 1=choose, 2=equilibration, 3=forced equilibration, 4=max value 0, 5=max value 1
 
+    # Hypothesis: Dantzig pricing — minimal per-iteration cost for small LPs
+    "simplex_dual_edge_weight_strategy": 1,  # 1=dantzig
+
     # IPM (if solver="ipm")
     "run_crossover": "on",
 

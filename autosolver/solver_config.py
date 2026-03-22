@@ -1,0 +1,26 @@
+"""
+HiGHS solver configuration. This file is modified by the agent.
+"""
+
+CONFIG = {
+    # Presolve
+    "presolve": "on",
+
+    # LP solver
+    "solver": "simplex",        # "simplex" or "ipm"
+    "simplex_strategy": 1,      # 0=choose, 1=dual, 4=primal
+    "simplex_scale_strategy": 1,  # 0=off, 1=choose, 2=equilibration, 3=forced equilibration, 4=max value 0, 5=max value 1
+
+    # IPM (if solver="ipm")
+    "run_crossover": "on",
+
+    # Parallel
+    "threads": 0,               # 0 = auto
+}
+
+
+def apply_config(h):
+    """Apply CONFIG dict to a highspy.Highs() instance."""
+    for key, value in CONFIG.items():
+        h.setOptionValue(key, value)
+    return h

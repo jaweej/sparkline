@@ -14,8 +14,8 @@ CONFIG = {
     # IPM (if solver="ipm")
     "run_crossover": "on",
 
-    # Parallel
-    "threads": 0,               # 0 = auto
+    # Hypothesis: single thread avoids overhead for small LPs
+    "threads": 1,               # 0 = auto
 }
 
 

@@ -9,7 +9,8 @@ CONFIG = {
     # LP solver
     "solver": "simplex",        # "simplex" or "ipm"
     "simplex_strategy": 1,      # 0=choose, 1=dual, 4=primal
-    "simplex_scale_strategy": 1,  # 0=off, 1=choose, 2=equilibration, 3=forced equilibration, 4=max value 0, 5=max value 1
+    # Hypothesis: skip scaling overhead for small LPs
+    "simplex_scale_strategy": 0,  # 0=off, 1=choose, 2=equilibration, 3=forced equilibration, 4=max value 0, 5=max value 1
 
     # IPM (if solver="ipm")
     "run_crossover": "on",

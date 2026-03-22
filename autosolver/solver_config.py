@@ -18,6 +18,10 @@ CONFIG = {
     # IPM (if solver="ipm")
     "run_crossover": "on",
 
+    # Hypothesis: disable DSE checks since we use Dantzig pricing
+    "less_infeasible_DSE_check": False,
+    "less_infeasible_DSE_choose_row": False,
+
     # Hypothesis: single thread avoids overhead for small LPs
     "threads": 1,               # 0 = auto
 }
